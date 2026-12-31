@@ -1,6 +1,6 @@
 # RalphX
 
-A local prototype for granting an agent temporary access to one task on X Layer. The agent reads public block statistics and requests a short summary through OpenRouter. It has no wallet or transaction permissions.
+A local prototype for granting an agent temporary access to one task on X Layer. The agent reads public block statistics and requests a short summary via the RalphX gateway. It has no wallet or transaction permissions.
 
 ## Run the alpha
 
