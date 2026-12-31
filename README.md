@@ -4,12 +4,6 @@
 
 [Website](https://ralphxagents.com/) · [Agent Desk](https://ralphxagents.com/app/) · [Browser verifier](https://ralphxagents.com/#verify) · [Gateway](https://github.com/ralphxagents/gateway) · [Contracts](https://github.com/ralphxagents/contracts)
 
-**$RALPHX · X Layer · Chain ID 196**
-
-```text
-0x9d611d1ef54482c51c541995ae5a3cf4987dee22
-```
-
 This repository contains the journal verifier shared by the local RalphX dashboard and gateway. It reconstructs the permission history of a Block Reader session from a JSON export. You can inspect the last signed event, compare two versions of a journal or repeat the signature checks through a read-only X Layer RPC call.
 
 **Status** · Alpha · Node.js 24 · X Layer mainnet, chain ID 196
