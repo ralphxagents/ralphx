@@ -1,0 +1,12 @@
+{
+  "name": "ralphx-ralphx",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "0.8.2"
+  }
+}
