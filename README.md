@@ -1,5 +1,7 @@
 # RalphX
 
+**Ticker** · `$RALPH`
+
 **Permission journals for read-only agents on X Layer**
 
 [Website](https://ralphxagents.com/) · [Agent Desk](https://ralphxagents.com/app/) · [Browser verifier](https://ralphxagents.com/#verify) · [Gateway](https://github.com/ralphxagents/gateway) · [Contracts](https://github.com/ralphxagents/contracts)
